@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="Courses" class="custom-card">
+        <!-- Button on top right -->
+        <div class="slds-m-bottom_small slds-text-align_right">
+            <lightning-button label="Create New Course" variant="brand" onclick={handleCreateCourse}>
+            </lightning-button>
+        </div>
+
+        <!-- Table to show courses -->
+        <lightning-datatable key-field="Id" data={courses} columns={columns} onrowaction={handleRowAction}
+            hide-checkbox-column>
+        </lightning-datatable>
+
+        <!-- Modal to show Create Course Form -->
+        <template if:true={isModalOpen}>
+            <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                    <header class="slds-modal__header">
+                        <h2 class="slds-text-heading_medium"> {modalTitle}</h2>
+                        <button class="slds-button slds-button_icon slds-modal__close" title="Close"
+                            onclick={closeModal}>
+                            <lightning-icon icon-name="utility:close" alternative-text="close"
+                                size="small"></lightning-icon>
+                            <span class="slds-assistive-text">Close</span>
+                        </button>
+                    </header>
+                    <div class="slds-modal__content">
+                        <!-- Pass record-id for update mode -->
+                        <c-course-form record-id={recordIdToEdit} onformsubmit={handleFormSubmit}>
+                        </c-course-form>
+                    </div>
+                </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+    </lightning-card>
+</template>

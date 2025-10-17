@@ -1,0 +1,9 @@
+<template>
+    <h1>Parent Component</h1>
+
+    <lightning-button type="submit" variant="brand" label="Click me" onclick={handleClick}></lightning-button>
+
+    <template if:true={isVisible}>
+        <c-life-cycle-child-component-example></c-life-cycle-child-component-example>
+    </template>
+</template>

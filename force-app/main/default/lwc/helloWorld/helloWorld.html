@@ -1,0 +1,50 @@
+<template>
+    <!-- <h1>Hello World</h1> -->
+    <!-- <template if:true={accounts.data}>
+        <ul>
+            <template for:each={accounts.data} for:item="acc">
+                <li key={acc.Id}>{acc.Name} - {acc.Phone}</li>
+            </template>
+        </ul>
+    </template>
+    <template if:true={accounts.error}>
+        <p>Error: {accounts.error.body.message}</p>
+    </template>
+
+    <lightning-button label="get Account Record" onclick={handleAccountData}></lightning-button> -->
+
+
+<!-- Custom Labels Example  -->
+ <h1>{label.welcome}</h1>
+
+    <!-- Account Insert/Create Code -->
+
+    <lightning-card title="Create Account">
+        <lightning-input label="Account Name" onchange={handleChange}></lightning-input>
+        <!-- <lightning-input label="Account Number" onchange={handleChange}></lightning-input> -->
+        <lightning-button label="Save" onclick={handleSave}></lightning-button>
+    </lightning-card>
+
+
+
+    <!-- Account Update Code -->
+     <lightning-input 
+        label="Account Id" 
+        value={accId} 
+        onchange={handleIdChange}>
+    </lightning-input>
+
+    <!-- Input for Account Name -->
+    <lightning-input 
+        label="New Account Name" 
+        value={accName} 
+        onchange={handleNameChange}>
+    </lightning-input>
+
+    <!-- Update Button -->
+    <lightning-button 
+        label="Update Account" 
+        onclick={handleUpdate}>
+    </lightning-button>
+
+</template>

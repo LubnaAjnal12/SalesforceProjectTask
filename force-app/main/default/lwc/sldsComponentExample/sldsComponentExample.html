@@ -1,0 +1,49 @@
+<template>
+    <div class="slds-box" style="background-color: white;">
+        <div class="slds-grid slds-wrap">
+
+            <div class="slds-col slds-size_6-of-12">
+                <div class="slds-form-element">
+                    <!-- Label with Required Mark -->
+                    <label class="slds-form-element__label" for="input-name">
+                        <abbr class="slds-required" title="required">*</abbr>
+                        Name
+                    </label>
+
+                    <!-- Input Wrapper -->
+                    <div class="slds-form-element__control slds-p-right_medium">
+                        <input type="text" id="input-name" class="slds-input" required placeholder="Enter your name"
+                             oninput={handleChange} />
+                    </div>
+                </div>
+            </div>
+
+            <div class="slds-col slds-size_6-of-12">
+                <div class="slds-form-element">
+                    <!-- Label with Required Mark -->
+                    <label class="slds-form-element__label" for="input-age">
+                        <abbr class="slds-required" title="required">*</abbr>
+                        Age
+                    </label>
+
+                    <!-- Input Wrapper -->
+                    <div class="slds-form-element__control ">
+                        <input type="text" id="input-age" class="slds-input" required placeholder="Enter your age"
+                             oninput={handleChange} />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+<!-- Another Div For Submit Button -> which will show center of the page -->
+        <div class="slds-grid slds-wrap">
+            <div class="slds-col slds-size_12-of-12">
+
+                <button class="slds-button slds-button_brand slds-align_absolute-center slds-m-top_large">Submit</button>
+            </div>
+
+        </div>
+
+    </div>
+</template>
